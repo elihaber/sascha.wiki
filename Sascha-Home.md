@@ -31,4 +31,4 @@ Try clicking any links you can find in the previous sections. (I'm adding conten
 
 ## Who are you?
 
-I am Eli Haber, a developer born and raised in the US and currently living in Israel. You can reach me via [LinkedIn](www.linkedin.com/in/elihaber).
+I am Eli Haber, a developer born and raised in the US and living in Israel. You can reach me via [LinkedIn](www.linkedin.com/in/elihaber).
