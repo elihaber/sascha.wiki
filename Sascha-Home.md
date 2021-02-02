@@ -9,11 +9,12 @@ Sascha is a chess engine. It accepts positions or moves from a client, and calcu
 * Sascha has two basic modes of play:
   * Random -- the engine will select a random move from all the legal moves
   * Minimax -- the engine will select a move that maximizes the advantage of the player represented by the engine
-* Sascha has four modules:
-  * Main - runs the program
+* Sascha contains these modules:
+  * Main - runs the program (not really a module)
   * Input Handler - controls input from the chess client
   * Output Handler - sends messages to the chess client
-  * Engine - does the actual work of selecting moves, and handles messages from/to the input and output handlers
+  * Engine - selects moves to play, testing them out and evaluating them by using the Gameplay module; also handles messages from/to the input and output handlers
+  * Gameplay - handles all aspects of chess: the board, pieces, performing and undoing moves, etc. The engine uses this module to do the actual work.
 * Sascha was developed by Eli Haber in C++ using Visual Studio Code. It was compiled using MINGW64.
 
 ## Can I get more details about the bullet points?
