@@ -9,7 +9,7 @@ Sascha is a chess engine. It accepts positions or moves from a client, and calcu
 * Sascha has two basic modes of play:
   * Random -- the engine will select a random move from all the legal moves
   * Minimax -- the engine will select a move that maximizes the advantage of the player represented by the engine
-* Sascha has four basic modules:
+* Sascha has four modules:
   * Main - runs the program
   * Input Handler - controls input from the chess client
   * Output Handler - sends messages to the chess client
