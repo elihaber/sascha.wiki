@@ -26,8 +26,8 @@ I wrote it for fun and as a programming exercise. I'm not trying to compete with
   * Gameplay - handles all aspects of chess: the board, pieces, performing and undoing moves, etc. The engine uses this module to do the actual work.
 * Sascha was developed by Eli Haber in C++ using Visual Studio Code. It was compiled using MINGW64.
 
-## Can I get more details about the bullet points?
-Yeah. I hope. Try clicking the links in that section. They might take you to some more detailed pages.
+## Lots of bullet points -- how about some details?
+Try clicking any links you can find in the previous sections. They might take you to some more detailed pages.
 
 ## Who are you?
 
