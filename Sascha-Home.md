@@ -22,4 +22,4 @@ Yeah. I hope. Try clicking the links in that section. They might take you to som
 
 ## Who are you?
 
-I am Eli Haber, a developer living in Israel. You can reach me via [LinkedIn](www.linkedin.com/in/elihaber).
+I am Eli Haber, a developer born and raised in the US and currently living in Israel. You can reach me via [LinkedIn](www.linkedin.com/in/elihaber).
