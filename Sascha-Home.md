@@ -27,7 +27,7 @@ I wrote it for fun and as a programming exercise. I'm not trying to compete with
 * Sascha was developed by Eli Haber in C++ using Visual Studio Code. It was compiled using MINGW64.
 
 ## Lots of bullet points -- how about some details?
-Try clicking any links you can find in the previous sections. They might take you to some more detailed pages.
+Try clicking any links you can find in the previous sections. (I'm adding content slowly.) They might take you to some more detailed pages.
 
 ## Who are you?
 
