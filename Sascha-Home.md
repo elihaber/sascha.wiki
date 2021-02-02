@@ -4,7 +4,16 @@ This is where you'll find any information I can find the time to write up about 
 ## What is Sascha?
 Sascha is a chess engine. It accepts positions or moves from a client, and calculates a move for the opponent to play.
 
-## Tell me more
+## Why did you write a chess engine? Do you really think you can compete against the big boys? Are you insane?
+I wrote it for fun and as a programming exercise. I'm not trying to compete with anyone. Some of the programming topics in Sascha are:
+* Separate threads for separate modules that are required to run concurrently
+* Factory for different chess engines and other items
+* Separation of largish program into independent modules, each with its own interface (interfaces not formally defined yet)
+* Implementing a communications protocol designed by an external source
+* Communicating with an external client that implements the other side of the communications protocol
+* Creating a simple minimax algorithm for move selection, and hopefully improving it with multi-threading (not done yet)
+
+## Tell me more about Sascha's design
 * Sascha communicates with a chess client using the [Universal Chess Interface](https://www.chessprogramming.org/UCI) ([UCI](http://wbec-ridderkerk.nl/html/UCIProtocol.html)) protocol.
 * Sascha has two basic modes of play:
   * Random -- the engine will select a random move from all the legal moves
