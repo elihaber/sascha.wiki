@@ -1,5 +1,3 @@
-# Summary of the Minimax Evaluator
-
 ## Purpose
 
 The purpose of the Minimax evaluator (and any evaluator) is to select a move to make based on a position on the board.
