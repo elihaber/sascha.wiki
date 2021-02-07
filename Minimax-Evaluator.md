@@ -30,4 +30,4 @@ I want to emphasize that everything in the last three paragraphs can be ignored 
 There are a couple of enhancements I'd like to make to the evaluator, but to be honest they are simply not my top priority right now. My purpose here was to create a simple chess engine and I am keeping that goal in mind when I prioritize changes that I need to make. Still, here are a couple of the most obvious improvements that could be made:
 * Alpha-beta pruning. This is a method of reducing the amount of work that the minimax algorithm has to do, and it shouldn't be too hard to implement a simple version of it. If you want more information, google it.
 * Hash table. Having a hash table of board positions and their evaluations could really speed up the algorithm.
-* Multi-threading the search. I have actually begun to do this. My results so far are disappointing. When I have time, this is actually the first improvement I will implement.
+* Multi-threading the search. I have actually begun to do this. My results so far are disappointing. When I have time, this is the first improvement I will implement.
