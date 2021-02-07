@@ -12,7 +12,7 @@ The score is an evaluation of the board position. A positive evaluation means th
 
 The function works recursively. After performing each move for the current player at the current position on the board, the evaluator calculates the score of that move by testing every possible response move by the other player, and evaluating that move. But in order to do that, it must check each response move from the original player to the opponent's original response move, and so on. Clearly, the number of possibilities to check grows exponentially the deeper you go. To limit the search to a reasonable length, a cut-off search depth is specified in the options.
 
-Some Ugly Stuff
+## Some Ugly Stuff
 
 Now, one more thing. I lied a little in my explanation. In order to save some time, I don't want to test every single move. I'd like to filter the moves if I can. So instead of testing every move, what I do is this:
 * Perform every move
